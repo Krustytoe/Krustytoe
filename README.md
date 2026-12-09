@@ -3,7 +3,7 @@
 
 **Solutions Architect | SRE Lead | AWS, Azure, FedRAMP High / DoD IL5**
 
-**25+ years in IT**, the last 15+ running SRE and cloud teams and making platforms reliable, observable, and boring in the best way, across AWS (commercial + GovCloud), Azure, and Kubernetes. Now applying the same discipline to **enterprise GenAI**: guardrailed, private, cost-governed RAG platforms on Amazon Bedrock and Azure OpenAI.
+**25+ years in IT**, the last 15+ running SRE and cloud teams on AWS (commercial + GovCloud), Azure, and Kubernetes, and making platforms reliable, observable, and boring in the best way. Now applying the same discipline to **enterprise GenAI**: guardrailed, private, cost-governed RAG platforms on Amazon Bedrock and Azure OpenAI.
 
 - 🏛️ Today: Solutions Architect / Tech Lead at SMX, leading cloud and SRE delivery for seven enterprise and government customers, with FedRAMP Moderate/High, DoD IL5/IL6, NIST 800-53, and CMMC in scope. I also lead an 8-person onshore/offshore cloud operations team for a Fortune 50 healthcare customer
 - 🌎 Before that: 10 years at Texas Capital Bank as SRE Tech Lead, running a 12-person global onshore/offshore SRE team on AWS and Azure
@@ -15,7 +15,7 @@
 
 - 🏦 **Led a 12-person global SRE team** in regulated banking (AWS + Azure): cut MTTR **~35%** and pages per on-call engineer **25–30%** with Datadog dashboards, Watchdog anomaly detection, forecast/outlier monitors, and alert correlation
 - 🔁 Cut repeat incidents **~20%** by feeding Dynatrace Davis AI root cause analysis into ServiceNow problem management
-- 📈 Met a **99.95% availability target** on customer-facing banking platforms, with HA/DR designed in from the start
+- 📈 Met a **99.95% availability target** on customer-facing banking platforms, with HA/DR built in
 - 🛡️ Brought **3 FedRAMP High / DoD IL5 environments** to ATO readiness on schedule, and continue to run their security controls
 - 🚚 **50+ services** migrated or re-platformed across multi-account AWS and EKS, built on standardized, reusable Terraform modules
 - 🧰 Built [claude-code-skills](https://github.com/Krustytoe/claude-code-skills), which my delivery team uses for Terraform plan risk scoring, incident triage, SLO burn-rate alerts, and GovCloud readiness checks. Nothing is applied without an engineer's approval
@@ -24,7 +24,7 @@
 
 | | |
 |---|---|
-| **AI / GenAI platforms** | Claude Code, Codex CLI, Gemini CLI (multi-agent repo setup with Ruler), Amazon Bedrock (Guardrails, Knowledge Bases, S3 Vectors), Azure OpenAI (content filters, Prompt Shields), Azure AI Search (hybrid + semantic ranking), APIM AI gateway, RAG, promptfoo evals / red-teaming, OpenTelemetry GenAI metrics |
+| **AI / GenAI platforms** | Claude Code, Codex CLI, Gemini CLI (multi-agent repo setup with Ruler), Abacus AI, Cline, Amazon Bedrock (Guardrails, Knowledge Bases, S3 Vectors), Azure OpenAI (content filters, Prompt Shields), Azure AI Search (hybrid + semantic ranking), APIM AI gateway, RAG, promptfoo evals / red-teaming, OpenTelemetry GenAI metrics |
 | **AIOps** | Datadog Watchdog, Dynatrace Davis AI, alert correlation, capacity forecasting |
 | **Reliability & operations** | SLOs, SLIs, error budgets, incident response, capacity planning, HA/DR, cost optimization (FinOps) |
 | **Cloud & platform** | AWS (incl. GovCloud: EC2, Lambda, VPC, IAM, S3, CloudFormation, Route 53), Azure, Windows infrastructure (IIS, AD, PowerShell remoting), SQL Server AG/WSFC, Linux |
