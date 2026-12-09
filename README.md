@@ -5,8 +5,8 @@
 
 **25+ years in IT**, the last 15+ running SRE and cloud teams on AWS (commercial + GovCloud), Azure, and Kubernetes, and making platforms reliable, observable, and boring in the best way. Now applying the same discipline to **enterprise GenAI**: guardrailed, private, cost-governed RAG platforms on Amazon Bedrock and Azure OpenAI.
 
-- 🏛️ Today: Solutions Architect / Tech Lead at SMX, leading cloud and SRE delivery for seven enterprise and government customers, with FedRAMP Moderate/High, DoD IL5/IL6, NIST 800-53, and CMMC in scope. I also lead an 8-person onshore/offshore cloud operations team for a Fortune 50 healthcare customer
-- 🌎 Before that: 10 years at Texas Capital Bank as SRE Tech Lead, running a 12-person global onshore/offshore SRE team on AWS and Azure
+- 🏛️ Today: Solutions Architect / Tech Lead at a federal IT services firm, leading cloud and SRE delivery for seven enterprise and government customers, with FedRAMP Moderate/High, DoD IL5/IL6, NIST 800-53, and CMMC in scope. I also lead an 8-person onshore/offshore cloud operations team for a Fortune 50 healthcare customer
+- 🌎 Before that: 10 years as SRE Tech Lead in regulated financial services, running a 12-person global onshore/offshore SRE team on AWS and Azure
 - 🔐 GenAI in regulated work: helped write the rules for LLM use on FedRAMP High / IL5 programs (Claude Code on Amazon Bedrock only, behind ADFS/PIV sign-in, US-only inference, no customer data)
 - 🧠 Lately: building production-shaped GenAI platforms (RAG with guardrails, private networking, per-team token budgets, and eval suites that gate every change) on AWS and Azure
 - 🤖 Also: agentic Claude Code workflows that tie together cloud, observability, and incident tooling. Every project repo below ships agent instructions (`AGENTS.md` / `CLAUDE.md`) kept in sync by CI, so Claude Code, Codex and Gemini CLI all work in them out of the box
