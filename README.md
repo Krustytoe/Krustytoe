@@ -1,36 +1,46 @@
 <!-- Use this repo (Krustytoe/Krustytoe) when you want to update your public GitHub profile bio, career impact summary, and featured projects list. -->
 ### Hi, I'm Tony 👋
 
-Solutions Architect / Tech Lead for **Cloud Engineering & SRE** with **25+ years in IT**, the last 14+ focused on making cloud platforms reliable, observable, and boring in the best way, across AWS (commercial + GovCloud), Azure, and Kubernetes. Now applying the same discipline to **enterprise GenAI**: guardrailed, private, cost-governed RAG platforms on Amazon Bedrock and Azure OpenAI.
+**Solutions Architect | SRE Lead | AWS, Azure, FedRAMP High / DoD IL5**
 
-- 🏛️ Today: architecture and SRE leadership for enterprise and government customers, with FedRAMP Moderate/High, DoD IL5/IL6, NIST 800-53, and CMMC in scope
-- 🌎 Before that: led a 12-person global onshore/offshore SRE org on AWS and Azure
+**25+ years in IT**, the last 15+ running SRE and cloud teams and making platforms reliable, observable, and boring in the best way, across AWS (commercial + GovCloud), Azure, and Kubernetes. Now applying the same discipline to **enterprise GenAI**: guardrailed, private, cost-governed RAG platforms on Amazon Bedrock and Azure OpenAI.
+
+- 🏛️ Today: Solutions Architect / Tech Lead at SMX, leading cloud and SRE delivery for seven enterprise and government customers, with FedRAMP Moderate/High, DoD IL5/IL6, NIST 800-53, and CMMC in scope. I also lead an 8-person onshore/offshore cloud operations team for a Fortune 50 healthcare customer
+- 🌎 Before that: 10 years at Texas Capital Bank as SRE Tech Lead, running a 12-person global onshore/offshore SRE team on AWS and Azure
+- 🔐 GenAI in regulated work: helped write the rules for LLM use on FedRAMP High / IL5 programs (Claude Code on Amazon Bedrock only, behind ADFS/PIV sign-in, US-only inference, no customer data)
 - 🧠 Lately: building production-shaped GenAI platforms (RAG with guardrails, private networking, per-team token budgets, and eval suites that gate every change) on AWS and Azure
 - 🤖 Also: agentic Claude Code workflows that tie together cloud, observability, and incident tooling. Every project repo below ships agent instructions (`AGENTS.md` / `CLAUDE.md`) kept in sync by CI, so Claude Code, Codex and Gemini CLI all work in them out of the box
 
 #### Impact
 
-- 🏦 **Led a 12-person global SRE org** in regulated financial services (AWS + Azure): cut MTTR **~35%**, reduced repeat incidents **~20%**, and lowered pages per on-call engineer **25%+** through runbook maturity, alert-routing cleanup, threshold tuning, and automated remediation of common failures
-- 📈 Met a **99.95% availability target** on customer-facing platforms
-- 🛡️ Architecture and SRE lead across **7 enterprise and government customers**; operated and maintained compliance controls for **3 FedRAMP High / DoD IL5 environments** through ATO readiness
+- 🏦 **Led a 12-person global SRE team** in regulated banking (AWS + Azure): cut MTTR **~35%** and pages per on-call engineer **25–30%** with Datadog dashboards, Watchdog anomaly detection, forecast/outlier monitors, and alert correlation
+- 🔁 Cut repeat incidents **~20%** by feeding Dynatrace Davis AI root cause analysis into ServiceNow problem management
+- 📈 Met a **99.95% availability target** on customer-facing banking platforms, with HA/DR designed in from the start
+- 🛡️ Brought **3 FedRAMP High / DoD IL5 environments** to ATO readiness on schedule, and continue to run their security controls
 - 🚚 **50+ services** migrated or re-platformed across multi-account AWS and EKS, built on standardized, reusable Terraform modules
+- 🧰 Built [claude-code-skills](https://github.com/Krustytoe/claude-code-skills), which my delivery team uses for Terraform plan risk scoring, incident triage, SLO burn-rate alerts, and GovCloud readiness checks. Nothing is applied without an engineer's approval
 
 #### What I work on
 
 | | |
 |---|---|
 | **AI / GenAI platforms** | Claude Code, Codex CLI, Gemini CLI (multi-agent repo setup with Ruler), Amazon Bedrock (Guardrails, Knowledge Bases, S3 Vectors), Azure OpenAI (content filters, Prompt Shields), Azure AI Search (hybrid + semantic ranking), APIM AI gateway, RAG, promptfoo evals / red-teaming, OpenTelemetry GenAI metrics |
-| **Cloud & platform** | AWS (incl. GovCloud), Azure, EKS / AKS, Windows infrastructure (IIS, AD, PowerShell remoting), SQL Server AG/WSFC, F5 BIG-IP |
+| **AIOps** | Datadog Watchdog, Dynatrace Davis AI, alert correlation, capacity forecasting |
+| **Reliability & operations** | SLOs, SLIs, error budgets, incident response, capacity planning, HA/DR, cost optimization (FinOps) |
+| **Cloud & platform** | AWS (incl. GovCloud: EC2, Lambda, VPC, IAM, S3, CloudFormation, Route 53), Azure, Windows infrastructure (IIS, AD, PowerShell remoting), SQL Server AG/WSFC, Linux |
+| **Containers** | Kubernetes (EKS / AKS), Docker, Helm |
 | **Infrastructure as Code** | Terraform, Ansible, PowerShell, Python, Bash |
-| **Observability as Code** | Prometheus, Grafana / Grafonnet, Datadog, Dynatrace, AppDynamics, Splunk, CloudWatch, PagerDuty |
-| **Delivery** | Azure DevOps, GitHub Actions, GitOps, blue/green deployments |
+| **Observability as Code** | Prometheus, Grafana / Alloy / Grafonnet, OpenTelemetry, Datadog, Dynatrace, AppDynamics, Splunk, CloudWatch, PagerDuty |
+| **Delivery** | Azure DevOps, GitHub Actions, GitLab, Jenkins, Octopus Deploy, GitOps, blue/green deployments |
+| **Network & security** | F5 BIG-IP (iControl REST), Fortinet security architecture, DoD SCCA |
 | **Compliance & supply chain** | FedRAMP, DoD IL5/IL6, NIST 800-53, CMMC, CUI handling, SBOMs, vulnerability-remediation SLAs |
 
 #### Certifications
 
-- Microsoft Certified Solutions Expert (MCSE): Cloud Platform & Infrastructure
-- DevOps Institute: Site Reliability Engineering Foundation (SRE-F)
+- AWS Certified Cloud Practitioner (CLF-C02)
 - CompTIA Security+
+- DevOps Institute: Site Reliability Engineering Foundation (SRE-F)
+- Microsoft Certified Solutions Expert (MCSE): Cloud Platform & Infrastructure (legacy)
 - AWS Certified Solutions Architect – Associate (SAA-C03): *in progress*
 
 #### Projects
