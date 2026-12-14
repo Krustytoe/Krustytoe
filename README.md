@@ -58,7 +58,12 @@
 
 #### How I like to build
 
-Git as the source of truth · validate → plan → approve → apply · tests for alerts, not just code · evals for AI, not just demos · least privilege by default · automate the second time, not the fifth.
+- **Git is the source of truth.** ClickOps is just a crime with no witnesses.
+- **validate → plan → approve → apply.** Never apply → pray → write the RCA.
+- **Tests for alerts, not just code.** An alert that never fires isn't quiet. It's broken.
+- **Evals for AI, not just demos.** "It worked in the demo" is not a metric.
+- **Least privilege by default.** Nobody needs `*:*`. Not even me. *Especially* not me.
+- **Automate the second time, not the fifth.** By the fifth time it's a personality trait.
 
 #### Get in touch
 
